@@ -1,0 +1,8 @@
+{
+  "name": "ИНФОРМАЦИОННОЕ ТАБЛО",
+  "description": "Современная система информационного оповещения: мобильная панель администратора, широкоформатный ТВ-экран 16:9 и видеорежим.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
